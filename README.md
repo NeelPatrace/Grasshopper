@@ -1,4 +1,4 @@
-# congenial
+# Grasshopper
 A project to reverse Grand Theft Auto San Andreas completely, and to rewrite and document every function. 
 
 #### Build Instructions
